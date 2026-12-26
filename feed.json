@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated_at": "2026-12-26T23:47:04+02:00",
+ "updated_at": "2026-12-27T00:23:08+02:00",
  "staff": [
   {
    "id": "nano",
@@ -368,7 +368,7 @@
    "note": "10 ألوان هودي اتبعتوا لك، ومستنيين رأيك في الألوان عشان نكمّل البوسترات",
    "media": [
     {
-     "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-hoodie/hamoushi-hoodie-sage%20%284%29.jpg",
+     "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-hoodie/hamoushi-hoodie-sage.jpg",
      "cap": "هودي حموشي — لون سيدج",
      "when": "2026-12-26"
     }
@@ -383,12 +383,12 @@
    "note": "الزرار بقى يقول جاب جديد ولا مفيش جديد ومعاه وقت آخر فحص، والتطبيق بيسأل المصدر كل 5 دقايق وهو مفتوح، والفيد بقى بيتحدّث من نفسه كل نص ساعة",
    "media": [
     {
-     "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-app/staff-32-11-3%20%283%29.jpg",
+     "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-app/staff-32-11-3.jpg",
      "cap": "شاشة الموظفين — 32 شغال / 11 من غير حساب / 3 متوقف",
      "when": "2026-12-26"
     },
     {
-     "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-app/projects-27%20%283%29.jpg",
+     "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-app/projects-27.jpg",
      "cap": "المشاريع — 27 مشروع",
      "when": "2026-12-26"
     }
@@ -428,7 +428,7 @@
    "title": "بورتريهات الشخصيات",
    "when": "2026-12-26",
    "pin": 9,
-   "note": "العشرة بورتريهات معتمدين منك — والتلاتة دول مرفوعين في مجلد المشروع",
+   "note": "العشرة بورتريهات معتمدين منك — كلهم مرفوعين في مجلد المشروع",
    "media": [
     {
      "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-portraits/ali.jpg",
@@ -436,13 +436,48 @@
      "when": "2026-12-26"
     },
     {
-     "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-portraits/yousef%20%282%29.jpg",
+     "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-portraits/yousef.jpg",
      "cap": "يوسف",
+     "when": "2026-12-26"
+    },
+    {
+     "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-portraits/adam.jpg",
+     "cap": "آدم",
+     "when": "2026-12-26"
+    },
+    {
+     "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-portraits/meral.jpg",
+     "cap": "ميرال",
      "when": "2026-12-26"
     },
     {
      "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-portraits/hamoushi.jpg",
      "cap": "حموشي",
+     "when": "2026-12-26"
+    },
+    {
+     "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-portraits/amr.jpg",
+     "cap": "عمرو",
+     "when": "2026-12-26"
+    },
+    {
+     "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-portraits/eyad.jpg",
+     "cap": "إياد",
+     "when": "2026-12-26"
+    },
+    {
+     "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-portraits/belal.jpg",
+     "cap": "بلال",
+     "when": "2026-12-26"
+    },
+    {
+     "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-portraits/talin.jpg",
+     "cap": "تالين",
+     "when": "2026-12-26"
+    },
+    {
+     "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-portraits/noreen.jpg",
+     "cap": "نورين",
      "when": "2026-12-26"
     }
    ]
@@ -462,6 +497,26 @@
    "when": "2026-12-26",
    "pin": 3,
    "note": "شغال عليه: يبص على كل صورك، يلاقي الوجوه، ويجمّعها في تاب «الأشخاص» — تسمّي كل واحد مرة واحدة وبعدها يعرفهم لوحده"
+  },
+  {
+   "id": "p-groups",
+   "state": "done",
+   "title": "الصور الجماعية التلاتة",
+   "when": "2026-12-26",
+   "pin": 10,
+   "note": "التلاتة نهائيين: المستكشفين، طقم الكورة، ولبس الرالي",
+   "media": [
+    {
+     "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-groups/rally-team.jpg",
+     "cap": "طقم الرالي",
+     "when": "2026-12-26"
+    },
+    {
+     "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-groups/explorers.jpg",
+     "cap": "المستكشفين",
+     "when": "2026-12-26"
+    }
+   ]
   }
  ]
 }
