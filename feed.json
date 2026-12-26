@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated_at": "2026-12-26T23:11:32+02:00",
+ "updated_at": "2026-12-26T23:23:16+02:00",
  "staff": [
   {
    "id": "nano",
@@ -365,7 +365,14 @@
    "title": "شخصيات الهودي",
    "when": "2026-12-26",
    "pin": 5,
-   "note": "10 ألوان هودي اتبعتوا لك، ومستنيين رأيك في الألوان عشان نكمّل البوسترات"
+   "note": "10 ألوان هودي اتبعتوا لك، ومستنيين رأيك في الألوان عشان نكمّل البوسترات",
+   "media": [
+    {
+     "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-hoodie/hamoushi-hoodie-sage%20%284%29.jpg",
+     "cap": "هودي حموشي — لون سيدج",
+     "when": "2026-12-26"
+    }
+   ]
   },
   {
    "id": "p-app",
@@ -373,7 +380,19 @@
    "title": "تطبيق «مشاريعي»",
    "when": "2026-12-26",
    "pin": 6,
-   "note": "الزرار بقى يقول جاب جديد ولا مفيش جديد ومعاه وقت آخر فحص، والتطبيق بيسأل المصدر كل 5 دقايق وهو مفتوح، والفيد بقى بيتحدّث من نفسه كل نص ساعة"
+   "note": "الزرار بقى يقول جاب جديد ولا مفيش جديد ومعاه وقت آخر فحص، والتطبيق بيسأل المصدر كل 5 دقايق وهو مفتوح، والفيد بقى بيتحدّث من نفسه كل نص ساعة",
+   "media": [
+    {
+     "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-app/staff-32-11-3%20%283%29.jpg",
+     "cap": "شاشة الموظفين — 32 شغال / 11 من غير حساب / 3 متوقف",
+     "when": "2026-12-26"
+    },
+    {
+     "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-app/projects-27%20%283%29.jpg",
+     "cap": "المشاريع — 27 مشروع",
+     "when": "2026-12-26"
+    }
+   ]
   },
   {
    "id": "p-tools46",
@@ -382,6 +401,51 @@
    "when": "2026-12-26",
    "pin": 7,
    "note": "المراجعة: 32 شغال، 11 مش محتاجين حساب، 3 متوقفين"
+  },
+  {
+   "id": "p-real",
+   "state": "done",
+   "title": "صور حقيقية لحموشي ويوسف",
+   "when": "2026-12-26",
+   "pin": 8,
+   "note": "النسخة النهائية: حموشي بالهودي ويوسف — والصور مرفوعة في مجلد المشروع",
+   "media": [
+    {
+     "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-real/yousef.jpg",
+     "cap": "يوسف — صورة حقيقية",
+     "when": "2026-12-26"
+    },
+    {
+     "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-real/hamoushi-hoodie.jpg",
+     "cap": "حموشي بالهودي",
+     "when": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": "p-portraits",
+   "state": "done",
+   "title": "بورتريهات الشخصيات",
+   "when": "2026-12-26",
+   "pin": 9,
+   "note": "العشرة بورتريهات معتمدين منك — والتلاتة دول مرفوعين في مجلد المشروع",
+   "media": [
+    {
+     "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-portraits/ali.jpg",
+     "cap": "علي",
+     "when": "2026-12-26"
+    },
+    {
+     "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-portraits/yousef%20%282%29.jpg",
+     "cap": "يوسف",
+     "when": "2026-12-26"
+    },
+    {
+     "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-portraits/hamoushi.jpg",
+     "cap": "حموشي",
+     "when": "2026-12-26"
+    }
+   ]
   }
  ]
 }
