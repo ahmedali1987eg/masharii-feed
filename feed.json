@@ -1,1 +1,366 @@
-{"version":1,"updated_at":"2026-12-26T19:42:00+02:00","staff":[{"id":"nano","status":"working","fn":"صور وتعديل صور","current":"شغال على حساب جوجل","when":"2026-12-26"},{"id":"muse","status":"blocked","fn":"مساعد ميتا","current":"مش متاح في مصر","when":"2026-12-26"},{"id":"flux","status":"blocked","fn":"صور فائقة الجودة","current":"محتاج دفع — مفيش خطة مجانية","when":"2026-12-26"},{"id":"viralio","status":"blocked","fn":"فيديو وصور","current":"كل خططه مدفوعة والرصيد صفر","when":"2026-12-26"},{"id":"leonardo","status":"working","fn":"صور ورسومات","current":"شغال","when":"2026-12-26"},{"id":"ideogram","status":"working","fn":"صور بنصوص","current":"شغال","when":"2026-12-26"},{"id":"chatgpt","status":"working","fn":"محادثة ومراجعة","current":"شغال","when":"2026-12-26"},{"id":"grok","status":"working","fn":"محادثة ومراجعة","current":"شغال","when":"2026-12-26"},{"id":"canva","status":"working","fn":"تصميم بوسترات","current":"شغال","when":"2026-12-26"},{"id":"figma","status":"working","fn":"تصميم واجهات","current":"شغال","when":"2026-12-26"},{"id":"krea","status":"working","fn":"صور وفيديو","current":"شغال — وفيه موديلات FLUX","when":"2026-12-26"},{"id":"flow","status":"working","fn":"فيديو من جوجل","current":"شغال","when":"2026-12-26"},{"id":"heygen","status":"working","fn":"أفاتار وفيديو كلام","current":"شغال","when":"2026-12-26"},{"id":"luma","status":"working","fn":"فيديو من نص أو صورة","current":"شغال","when":"2026-12-26"},{"id":"kling","status":"working","fn":"فيديو من نص أو صورة","current":"شغال","when":"2026-12-26"},{"id":"vidnoz","status":"working","fn":"فيديو وأفاتار","current":"شغال","when":"2026-12-26"},{"id":"akool","status":"working","fn":"فيديو ودبلجة","current":"شغال","when":"2026-12-26"},{"id":"sync","status":"working","fn":"مزامنة شفايف","current":"شغال","when":"2026-12-26"},{"id":"freelipsync","status":"noaccount","fn":"مزامنة شفايف","current":"من غير تسجيل","when":"2026-12-26"},{"id":"eleven","status":"working","fn":"أصوات عربية ودبلجة","current":"الخطة المجانية","when":"2026-12-26"},{"id":"gtts","status":"working","fn":"تحويل نص لصوت","current":"شغال على حساب جوجل","when":"2026-12-26"},{"id":"antigravity","status":"working","fn":"كتابة كود","current":"شغال","when":"2026-12-26"},{"id":"claude","status":"working","fn":"كتابة ومراجعة","current":"شغال","when":"2026-12-26"},{"id":"qwen","status":"working","fn":"محادثة ومراجعة","current":"شغال","when":"2026-12-26"},{"id":"deepseek","status":"working","fn":"كود ومحادثة","current":"شغال","when":"2026-12-26"},{"id":"perplexity","status":"working","fn":"بحث بمصادر","current":"شغال","when":"2026-12-26"},{"id":"notebooklm","status":"working","fn":"تلخيص ملفات","current":"شغال","when":"2026-12-26"},{"id":"n8n","status":"working","fn":"أتمتة","current":"شغال","when":"2026-12-26"},{"id":"clay","status":"working","fn":"بحث بيانات","current":"اتسجل بالإيميل التاني واتأكد","when":"2026-12-26"},{"id":"pwabuilder","status":"noaccount","fn":"تحويل موقع لتطبيق","current":"من غير تسجيل","when":"2026-12-26"},{"id":"decompiler","status":"noaccount","fn":"فكّ APK","current":"من غير تسجيل","when":"2026-12-26"},{"id":"sentry","status":"working","fn":"تسجيل أخطاء","current":"شغال","when":"2026-12-26"},{"id":"codemagic","status":"working","fn":"بناء وتوقيع","current":"شغال","when":"2026-12-26"},{"id":"diawi","status":"working","fn":"توزيع نسخ","current":"شغال","when":"2026-12-26"},{"id":"appetize","status":"working","fn":"تجربة في المتصفح","current":"شغال","when":"2026-12-26"},{"id":"gofile","status":"noaccount","fn":"رفع ملفات","current":"من غير تسجيل","when":"2026-12-26"},{"id":"apksigner","status":"noaccount","fn":"توقيع APK","current":"أداة على الكمبيوتر","when":"2026-12-26"},{"id":"instinct","status":"noaccount","fn":"التطبيق نفسه","current":"شغال دلوقتي","when":"2026-12-26"},{"id":"vidogrid","status":"working","fn":"فيديو واستضافة","current":"شغال","when":"2026-12-26"},{"id":"aistudio","status":"working","fn":"نماذج جوجل","current":"شغال","when":"2026-12-26"},{"id":"github","status":"working","fn":"تخزين الكود","current":"شغال","when":"2026-12-26"},{"id":"apktoolm","status":"noaccount","fn":"بناء APK","current":"تطبيق أندرويد","when":"2026-12-26"},{"id":"codeonthego","status":"noaccount","fn":"كود على الموبايل","current":"تطبيق أندرويد","when":"2026-12-26"},{"id":"shizuku","status":"noaccount","fn":"صلاحيات أندرويد","current":"تطبيق أندرويد","when":"2026-12-26"},{"id":"markitdown","status":"noaccount","fn":"تحويل ملفات لنص","current":"أداة","when":"2026-12-26"},{"id":"mcp","status":"noaccount","fn":"ربط الأدوات","current":"بروتوكول","when":"2026-12-26"}],"projects":[{"id":"p-app","state":"active","title":"مشاريعي — تطبيق المشاريع","note":"عارض الصور اتصلح والنسخة الجديدة اتبعتت","when":"2026-12-26"}]}
+{
+ "version": 2,
+ "updated_at": "2026-12-26T22:30:05+02:00",
+ "staff": [
+  {
+   "id": "nano",
+   "status": "working",
+   "fn": "صور وتعديل صور",
+   "current": "شغال على حساب جوجل",
+   "when": "2026-12-26"
+  },
+  {
+   "id": "muse",
+   "status": "blocked",
+   "fn": "مساعد ميتا",
+   "current": "مش متاح في مصر",
+   "when": "2026-12-26"
+  },
+  {
+   "id": "flux",
+   "status": "blocked",
+   "fn": "صور فائقة الجودة",
+   "current": "محتاج دفع — مفيش خطة مجانية",
+   "when": "2026-12-26"
+  },
+  {
+   "id": "viralio",
+   "status": "blocked",
+   "fn": "فيديو وصور",
+   "current": "كل خططه مدفوعة والرصيد صفر",
+   "when": "2026-12-26"
+  },
+  {
+   "id": "leonardo",
+   "status": "working",
+   "fn": "صور ورسومات",
+   "current": "شغال",
+   "when": "2026-12-26"
+  },
+  {
+   "id": "ideogram",
+   "status": "working",
+   "fn": "صور بنصوص",
+   "current": "شغال",
+   "when": "2026-12-26"
+  },
+  {
+   "id": "chatgpt",
+   "status": "working",
+   "fn": "محادثة ومراجعة",
+   "current": "شغال",
+   "when": "2026-12-26"
+  },
+  {
+   "id": "grok",
+   "status": "working",
+   "fn": "محادثة ومراجعة",
+   "current": "شغال",
+   "when": "2026-12-26"
+  },
+  {
+   "id": "canva",
+   "status": "working",
+   "fn": "تصميم بوسترات",
+   "current": "شغال",
+   "when": "2026-12-26"
+  },
+  {
+   "id": "figma",
+   "status": "working",
+   "fn": "تصميم واجهات",
+   "current": "شغال",
+   "when": "2026-12-26"
+  },
+  {
+   "id": "krea",
+   "status": "working",
+   "fn": "صور وفيديو",
+   "current": "شغال — وفيه موديلات FLUX",
+   "when": "2026-12-26"
+  },
+  {
+   "id": "flow",
+   "status": "working",
+   "fn": "فيديو من جوجل",
+   "current": "شغال",
+   "when": "2026-12-26"
+  },
+  {
+   "id": "heygen",
+   "status": "working",
+   "fn": "أفاتار وفيديو كلام",
+   "current": "شغال",
+   "when": "2026-12-26"
+  },
+  {
+   "id": "luma",
+   "status": "working",
+   "fn": "فيديو من نص أو صورة",
+   "current": "شغال",
+   "when": "2026-12-26"
+  },
+  {
+   "id": "kling",
+   "status": "working",
+   "fn": "فيديو من نص أو صورة",
+   "current": "شغال",
+   "when": "2026-12-26"
+  },
+  {
+   "id": "vidnoz",
+   "status": "working",
+   "fn": "فيديو وأفاتار",
+   "current": "شغال",
+   "when": "2026-12-26"
+  },
+  {
+   "id": "akool",
+   "status": "working",
+   "fn": "فيديو ودبلجة",
+   "current": "شغال",
+   "when": "2026-12-26"
+  },
+  {
+   "id": "sync",
+   "status": "working",
+   "fn": "مزامنة شفايف",
+   "current": "شغال",
+   "when": "2026-12-26"
+  },
+  {
+   "id": "freelipsync",
+   "status": "noaccount",
+   "fn": "مزامنة شفايف",
+   "current": "من غير تسجيل",
+   "when": "2026-12-26"
+  },
+  {
+   "id": "eleven",
+   "status": "working",
+   "fn": "أصوات عربية ودبلجة",
+   "current": "الخطة المجانية",
+   "when": "2026-12-26"
+  },
+  {
+   "id": "gtts",
+   "status": "working",
+   "fn": "تحويل نص لصوت",
+   "current": "شغال على حساب جوجل",
+   "when": "2026-12-26"
+  },
+  {
+   "id": "antigravity",
+   "status": "working",
+   "fn": "كتابة كود",
+   "current": "شغال",
+   "when": "2026-12-26"
+  },
+  {
+   "id": "claude",
+   "status": "working",
+   "fn": "كتابة ومراجعة",
+   "current": "شغال",
+   "when": "2026-12-26"
+  },
+  {
+   "id": "qwen",
+   "status": "working",
+   "fn": "محادثة ومراجعة",
+   "current": "شغال",
+   "when": "2026-12-26"
+  },
+  {
+   "id": "deepseek",
+   "status": "working",
+   "fn": "كود ومحادثة",
+   "current": "شغال",
+   "when": "2026-12-26"
+  },
+  {
+   "id": "perplexity",
+   "status": "working",
+   "fn": "بحث بمصادر",
+   "current": "شغال",
+   "when": "2026-12-26"
+  },
+  {
+   "id": "notebooklm",
+   "status": "working",
+   "fn": "تلخيص ملفات",
+   "current": "شغال",
+   "when": "2026-12-26"
+  },
+  {
+   "id": "n8n",
+   "status": "working",
+   "fn": "أتمتة",
+   "current": "شغال",
+   "when": "2026-12-26"
+  },
+  {
+   "id": "clay",
+   "status": "working",
+   "fn": "بحث بيانات",
+   "current": "اتسجل بالإيميل التاني واتأكد",
+   "when": "2026-12-26"
+  },
+  {
+   "id": "pwabuilder",
+   "status": "noaccount",
+   "fn": "تحويل موقع لتطبيق",
+   "current": "من غير تسجيل",
+   "when": "2026-12-26"
+  },
+  {
+   "id": "decompiler",
+   "status": "noaccount",
+   "fn": "فكّ APK",
+   "current": "من غير تسجيل",
+   "when": "2026-12-26"
+  },
+  {
+   "id": "sentry",
+   "status": "working",
+   "fn": "تسجيل أخطاء",
+   "current": "شغال",
+   "when": "2026-12-26"
+  },
+  {
+   "id": "codemagic",
+   "status": "working",
+   "fn": "بناء وتوقيع",
+   "current": "شغال",
+   "when": "2026-12-26"
+  },
+  {
+   "id": "diawi",
+   "status": "working",
+   "fn": "توزيع نسخ",
+   "current": "شغال",
+   "when": "2026-12-26"
+  },
+  {
+   "id": "appetize",
+   "status": "working",
+   "fn": "تجربة في المتصفح",
+   "current": "شغال",
+   "when": "2026-12-26"
+  },
+  {
+   "id": "gofile",
+   "status": "noaccount",
+   "fn": "رفع ملفات",
+   "current": "من غير تسجيل",
+   "when": "2026-12-26"
+  },
+  {
+   "id": "apksigner",
+   "status": "noaccount",
+   "fn": "توقيع APK",
+   "current": "أداة على الكمبيوتر",
+   "when": "2026-12-26"
+  },
+  {
+   "id": "instinct",
+   "status": "noaccount",
+   "fn": "التطبيق نفسه",
+   "current": "شغال دلوقتي",
+   "when": "2026-12-26"
+  },
+  {
+   "id": "vidogrid",
+   "status": "working",
+   "fn": "فيديو واستضافة",
+   "current": "شغال",
+   "when": "2026-12-26"
+  },
+  {
+   "id": "aistudio",
+   "status": "working",
+   "fn": "نماذج جوجل",
+   "current": "شغال",
+   "when": "2026-12-26"
+  },
+  {
+   "id": "github",
+   "status": "working",
+   "fn": "تخزين الكود",
+   "current": "شغال",
+   "when": "2026-12-26"
+  },
+  {
+   "id": "apktoolm",
+   "status": "noaccount",
+   "fn": "بناء APK",
+   "current": "تطبيق أندرويد",
+   "when": "2026-12-26"
+  },
+  {
+   "id": "codeonthego",
+   "status": "noaccount",
+   "fn": "كود على الموبايل",
+   "current": "تطبيق أندرويد",
+   "when": "2026-12-26"
+  },
+  {
+   "id": "shizuku",
+   "status": "noaccount",
+   "fn": "صلاحيات أندرويد",
+   "current": "تطبيق أندرويد",
+   "when": "2026-12-26"
+  },
+  {
+   "id": "markitdown",
+   "status": "noaccount",
+   "fn": "تحويل ملفات لنص",
+   "current": "أداة",
+   "when": "2026-12-26"
+  },
+  {
+   "id": "mcp",
+   "status": "noaccount",
+   "fn": "ربط الأدوات",
+   "current": "بروتوكول",
+   "when": "2026-12-26"
+  }
+ ],
+ "extras": [],
+ "projects": [
+  {
+   "id": "p-app",
+   "state": "active",
+   "title": "تطبيق «مشاريعي»",
+   "when": "2026-12-26",
+   "note": "زرار التحديث بقى يقول لك بالظبط: جاب جديد ولا مفيش جديد، ومعاه وقت آخر فحص. والتطبيق بيسأل المصدر كل 5 دقايق وهو مفتوح"
+  },
+  {
+   "id": "p-social",
+   "state": "active",
+   "title": "صفحات «عائلة يوسف»",
+   "when": "2026-12-26",
+   "note": "يوتيوب وإنستجرام وثريدز وإكس اتفتحوا باسم «عائلة يوسف» (@3eltena) وبالصورة الجديدة. تيك توك: الحساب موجود بس الدخول مقفول مؤقتاً بعد محاولات كتير"
+  },
+  {
+   "id": "p-drug",
+   "state": "active",
+   "title": "تطبيق دليل الأدوية",
+   "when": "2026-12-26",
+   "note": "شغال عليه: تصحيح الباركود في الداتابيز، وزرار مسح للباركود في شاشة المسح، وإعادة الشكل بألوان تطبيق «Drug Home»"
+  },
+  {
+   "id": "p-hoodie",
+   "state": "active",
+   "title": "شخصيات الهودي",
+   "when": "2026-12-26",
+   "note": "9 شخصيات بالهودي بالألوان اتبعتوا لك، ومستنيين اختيارك للألوان"
+  },
+  {
+   "id": "p-tools46",
+   "state": "active",
+   "title": "تسجيل الـ46 أداة",
+   "when": "2026-12-26",
+   "note": "المراجعة: 32 شغال، 11 مش محتاجين حساب، 3 متوقفين"
+  }
+ ]
+}
