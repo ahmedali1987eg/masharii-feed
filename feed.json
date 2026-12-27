@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated_at": "2026-12-27T21:54:25+02:00",
+ "updated_at": "2026-12-27T22:01:01+02:00",
  "staff": [
   {
    "id": "nano",
@@ -361,16 +361,56 @@
   },
   {
    "id": "p-hoodie",
-   "state": "active",
+   "state": "done",
    "title": "شخصيات الهودي",
    "when": "2026-12-26",
    "pin": 5,
-   "note": "10 ألوان هودي اتبعتوا لك، ومستنيين رأيك في الألوان عشان نكمّل البوسترات",
+   "note": "9 شخصيات بالهودي — يوسف · إياد · آدم · عمرو · بيبو · حموشي · ميرال · نورين · تالين — والصور جوه المشروع",
    "media": [
     {
-     "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-hoodie/hamoushi-hoodie-sage.jpg",
-     "cap": "هودي حموشي — لون سيدج",
-     "when": "2026-12-26"
+     "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-hoodie/yousef.jpg",
+     "cap": "يوسف بالهودي",
+     "when": "2026-12-27"
+    },
+    {
+     "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-hoodie/eyad.jpg",
+     "cap": "إياد بالهودي",
+     "when": "2026-12-27"
+    },
+    {
+     "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-hoodie/adam.jpg",
+     "cap": "آدم بالهودي",
+     "when": "2026-12-27"
+    },
+    {
+     "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-hoodie/amr.jpg",
+     "cap": "عمرو بالهودي",
+     "when": "2026-12-27"
+    },
+    {
+     "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-hoodie/bebo.jpg",
+     "cap": "بيبو بالهودي",
+     "when": "2026-12-27"
+    },
+    {
+     "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-hoodie/hamoushi.jpg",
+     "cap": "حموشي بالهودي",
+     "when": "2026-12-27"
+    },
+    {
+     "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-hoodie/miral.jpg",
+     "cap": "ميرال بالهودي",
+     "when": "2026-12-27"
+    },
+    {
+     "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-hoodie/nourin.jpg",
+     "cap": "نورين بالهودي",
+     "when": "2026-12-27"
+    },
+    {
+     "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-hoodie/taleen.jpg",
+     "cap": "تالين بالهودي",
+     "when": "2026-12-27"
     }
    ]
   },
@@ -430,6 +470,11 @@
    "pin": 9,
    "note": "العشرة بورتريهات معتمدين منك — كلهم مرفوعين في مجلد المشروع",
    "media": [
+    {
+     "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-portraits/ali-real.jpg",
+     "cap": "علي — بورتريه حقيقي",
+     "when": "2026-12-27"
+    },
     {
      "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-portraits/ali.jpg",
      "cap": "علي",
@@ -550,6 +595,36 @@
      "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-brand/banner-youtube.jpg",
      "cap": "بانر يوتيوب 2048×1152",
      "when": "2026-12-27"
+    },
+    {
+     "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-brand/medallion-primary.jpg",
+     "cap": "لوجو الميدالية — النسخة الأساسية",
+     "when": "2026-12-27"
+    },
+    {
+     "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-brand/medallion-emblem.jpg",
+     "cap": "لوجو الميدالية — الشعار",
+     "when": "2026-12-27"
+    },
+    {
+     "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-brand/monogram-yousef.jpg",
+     "cap": "مونوجرام بالشخصية",
+     "when": "2026-12-27"
+    },
+    {
+     "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-brand/inspector-portrait.jpg",
+     "cap": "المفتش سفاسيفو — بورتريه",
+     "when": "2026-12-27"
+    },
+    {
+     "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-brand/inspector-lens.jpg",
+     "cap": "المفتش سفاسيفو — المكبّر",
+     "when": "2026-12-27"
+    },
+    {
+     "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-brand/yousef-inspector-fullbody.jpg",
+     "cap": "يوسف بالمفتش — جسم كامل",
+     "when": "2026-12-27"
     }
    ]
   },
@@ -560,7 +635,59 @@
    "when": "2026-12-27",
    "pin": 2,
    "note": "10 فيديوهات Public على كل منصة (يوتيوب · تيك توك · إنستجرام · ثريدز · إكس) بكابشن موحّد — «اسم الفيلم | عائلة سفاسيفو — فيلم كرتون قصير» + لينك القناة. فيلم المكرونة لسه واقف على التحقق في يوتيوب",
-   "url": "https://www.youtube.com/@3eltena"
+   "url": "https://www.youtube.com/@3eltena",
+   "files": [
+    {
+     "name": "الزقاق",
+     "url": "https://youtube.com/shorts/LDvu9EEOhQw",
+     "when": "2026-12-27"
+    },
+    {
+     "name": "الكنز",
+     "url": "https://youtube.com/shorts/GCbGhOkvbAY",
+     "when": "2026-12-27"
+    },
+    {
+     "name": "الرالي",
+     "url": "https://youtube.com/shorts/YduitjFBxKE",
+     "when": "2026-12-27"
+    },
+    {
+     "name": "يوسف والأسد",
+     "url": "https://youtube.com/shorts/3ML5HS9USO4",
+     "when": "2026-12-27"
+    },
+    {
+     "name": "انت ويوسف ضد الأشرار",
+     "url": "https://youtube.com/shorts/Qv0Jj9vp8w4",
+     "when": "2026-12-27"
+    },
+    {
+     "name": "الكنز المستخبي في الفيلا",
+     "url": "https://youtube.com/shorts/HTCh7Yhjf7s",
+     "when": "2026-12-27"
+    },
+    {
+     "name": "يوسف والأسد القصير",
+     "url": "https://youtube.com/shorts/Fx_7iaNxaQs",
+     "when": "2026-12-27"
+    },
+    {
+     "name": "فيلم الولاد",
+     "url": "https://youtube.com/shorts/rJuzdFXcz5I",
+     "when": "2026-12-27"
+    },
+    {
+     "name": "البطة",
+     "url": "https://youtube.com/shorts/IwRrxKCR6qw",
+     "when": "2026-12-27"
+    },
+    {
+     "name": "العراك",
+     "url": "https://youtube.com/shorts/946Ro4FHhdA",
+     "when": "2026-12-27"
+    }
+   ]
   },
   {
    "id": "p-cutout",
@@ -568,7 +695,14 @@
    "title": "يوسف مقطوع بخلفية شفافة",
    "when": "2026-12-27",
    "pin": 6,
-   "note": "يوسف من فيلم الأسد، مقطوع وخلفيته شفافة PNG ونضيف من أي أثر للصيدلية"
+   "note": "يوسف من فيلم الأسد، مقطوع وخلفيته شفافة PNG ونضيف من أي أثر للصيدلية",
+   "media": [
+    {
+     "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-cutout/yousef-cutout.png",
+     "cap": "يوسف — PNG بخلفية شفافة",
+     "when": "2026-12-27"
+    }
+   ]
   },
   {
    "id": "p-capcut",
@@ -584,7 +718,19 @@
    "title": "الصورة الجماعية لعائلة سفاسيفو",
    "when": "2026-12-27",
    "pin": 3,
-   "note": "العشرة كلهم في صورة واحدة (يوسف · إياد · آدم · عمرو · بيبو · حموشي · ميرال · نورين · تالين · علي)، بشرة طبيعية زي الأصل من غير توحيد، واللوجو الذهبي في الركن — بمقاسين 4:5 ومربع"
+   "note": "العشرة كلهم في صورة واحدة (يوسف · إياد · آدم · عمرو · بيبو · حموشي · ميرال · نورين · تالين · علي)، بشرة طبيعية زي الأصل من غير توحيد، واللوجو الذهبي في الركن — بمقاسين 4:5 ومربع",
+   "media": [
+    {
+     "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-family-photo/family-10-4x5.jpg",
+     "cap": "الصورة الجماعية — 4:5",
+     "when": "2026-12-27"
+    },
+    {
+     "url": "https://ahmedali1987eg.github.io/masharii-feed/media/p-family-photo/family-10-square.jpg",
+     "cap": "الصورة الجماعية — مربع",
+     "when": "2026-12-27"
+    }
+   ]
   },
   {
    "id": "p-muse",
